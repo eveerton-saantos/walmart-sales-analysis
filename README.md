@@ -46,13 +46,13 @@ A granularidade de referência é loja/semana. O tratamento de localidade evita 
 
 ### Página 1 — Resumo executivo
 
-![Resumo executivo do dashboard Walmart](docs/images/01-resumo-executivo.webp)
+![Resumo Executivo](https://raw.githubusercontent.com/everton-saantos/walmart-sales-analysis/main/docs/images/01-resumo-executivo.webp)
 
 Visão de receita total, lojas, média semanal e lift de feriado, com filtros de ano, tipo de semana e loja. Inclui evolução mensal da receita, ranking das dez lojas com maior faturamento e comparação entre semanas de feriado e regulares.
 
 ### Página 2 — Análise exploratória: fatores externos e macro
 
-![Análise exploratória dos fatores externos](docs/images/02-analise-macro.webp)
+![Análise Exploratória](https://raw.githubusercontent.com/everton-saantos/walmart-sales-analysis/main/docs/images/02-analise-macro.webp)
 
 Dispersões de temperatura versus vendas semanais e desemprego versus receita acumulada por loja, além de gráfico combinado de receita mensal e preço médio do combustível. As visualizações permitem explorar associações em granularidades distintas, sem estabelecer causalidade.
 
